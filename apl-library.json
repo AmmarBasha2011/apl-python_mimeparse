@@ -1,20 +1,20 @@
 {
-  "name": "python_mimeparse",
-  "package": "python-mimeparse",
-  "version": "1.0.0",
-  "title": "مكتبة python_mimeparse — مكتبة mimeparse للغة APL للغة APL",
-  "description": "مكتبة mimeparse للغة APL. كلمات عربية للغة APL تلف حزمة mimeparse.",
-  "entry": "python_mimeparse_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "python-mimeparse"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "python_mimeparse"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-python_mimeparse"
+ "name": "python_mimeparse",
+ "package": "python-mimeparse",
+ "version": "1.0.0",
+ "title": "مكتبة python_mimeparse للغة APL",
+ "description": "مكتبة mimeparse للغة APL. كلمات عربية للغة APL تلف حزمة mimeparse.",
+ "entry": "python_mimeparse_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "python-mimeparse"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "python_mimeparse"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-python_mimeparse"
 }
